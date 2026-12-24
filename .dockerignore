@@ -1,0 +1,8 @@
+# Image servíruje celou složku, proto do ní nesmí git ani soubory sestavení
+.git
+.github
+.gitignore
+.dockerignore
+.idea
+Dockerfile
+README.md
